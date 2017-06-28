@@ -28,3 +28,18 @@ about different things."
 because different players have different models.  Might use breakout
 to see how things can be harmonized.  Carsten suggests having a Sunday
 breakout specifically for modeling identity management."
+
+## Media Type Evolution
+
+How do we handle the evolution of media types?  The browser Web
+handles media type evolution (e.g., of HTML) pretty much outside the
+protocol features for content negotiation.  For IoT, various proposals
+around media type versioning and the addition of version parameters to
+messages are more about preventing communication between incompatible
+implementations than actually about enabling communication.  CoAP also
+has the specific challenge of mapping each new media type definition
+to a single number, so there is no "+cbor" or generic media type
+information that can be used in an implementation to enable partial
+processing of information.  Can this maybe remedied by metadata
+(self-description/thing description)?
+
