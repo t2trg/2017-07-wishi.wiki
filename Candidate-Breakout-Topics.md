@@ -43,3 +43,19 @@ information that can be used in an implementation to enable partial
 processing of information.  Can this maybe remedied by metadata
 (self-description/thing description)?
 
+## Architectural and administrative organization
+
+Organizations and projects have different scope and play different roles with respect to each other. Still there is a fair amount of overlap and responsibilities.
+It is proposed to have a Breakout session to discuss about scopes (technical and commercial), overlaps, and potential collaborations, considering also administrative topics such as licenses, membership, openness, means of participation, etc.
+
+Contact: Juan Carlos
+
+## IoT Security - Threats, Security mitigations and Profiles
+
+(Oscar Garcia-Morchon and Thorsten Dahm)
+
+The IoT is exposed to a high number of attack vectors, that if sucessfully exploited by an attacker can have severe consequences.
+However, there are many different use cases and many different types of threats.
+Topics for discussion include: What are those threats? What are potential mitigation strategies? Which classification of use cases is a good one? Which threats apply to which use cases and which mitigation strategies should be used? What should be the processes to ensure a secure IoT system?
+
+The information contained in this message may be confidential and legally protected under applicable law. The message is intended solely for the addressee(s). If you are not the intended recipient, you are hereby notified that any use, forwarding, dissemination, or reproduction of this message is strictly prohibited and may be unlawful. If you are not the intended recipient, please contact the sender by return e-mail and destroy all copies of the original message.
