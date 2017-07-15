@@ -8,6 +8,17 @@ coordination call are all that is listed.
 
 # Candidate Breakout Topics
 
+## Building a Corpus of Useful Examples/Use Cases
+
+How do we know when we are done?
+We need to check our designs against realistic use cases, which then
+turn into examples of using the technology.
+Different technological approaches should be measured against the same
+set of use cases/examples, so it is a good idea to collect them for
+all to use.  How do we do that?
+
+(Also touches on licensing and organization, below.)
+
 ## Aggregating Data from Different Models
 
 "there are lots of competing attempts at standards.  There is not much
