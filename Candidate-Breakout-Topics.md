@@ -57,5 +57,3 @@ Contact: Juan Carlos
 The IoT is exposed to a high number of attack vectors, that if sucessfully exploited by an attacker can have severe consequences.
 However, there are many different use cases and many different types of threats.
 Topics for discussion include: What are those threats? What are potential mitigation strategies? Which classification of use cases is a good one? Which threats apply to which use cases and which mitigation strategies should be used? What should be the processes to ensure a secure IoT system?
-
-The information contained in this message may be confidential and legally protected under applicable law. The message is intended solely for the addressee(s). If you are not the intended recipient, you are hereby notified that any use, forwarding, dissemination, or reproduction of this message is strictly prohibited and may be unlawful. If you are not the intended recipient, please contact the sender by return e-mail and destroy all copies of the original message.
