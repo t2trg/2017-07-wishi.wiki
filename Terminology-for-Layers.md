@@ -24,7 +24,6 @@ An unorganized list of topics and ideas mentioned, to use as input.
    - Use of intermediary as analysis tool to get (generate, find, or specify/request) a point-to-point translator
    - Goal should be to generate efficient translators, not go up through intermediary every time
    - Intermediary needs to have broad semantic scope
-- 
 
 # Layers
 
