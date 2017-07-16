@@ -1,0 +1,69 @@
+This wiki page (in markdown) tries to capture the results of the first breakout.
+
+Michael McCool, Dan Brickley, Milan M, Kerry Lynn. Juan Carlos Zuniga, Carsten Bormann
+
+Semantic Interoperability — understand what
+the data/actions mean
+(Probably rooted in ontologies, vocabularies)
+
+Structural: Know how to find certain
+information, understand the composition
+(Information Model?, Data Model?, ASN.1, XSD, ...)
+Two levels:
+  * primitive -- constrained by serialization [data model]
+  * more abstract, still structural [information model]
+
+Syntactic: parse/generate (Serialization; pretty much
+domain-independent -- comes from representation
+framework, BER, XML serialization, EXI, JSON, CBOR...)
+
+# Categories:
+
+* (Needs all three) Application wants to:
+    * control one or more devices
+    * possibly discover the right device for that
+    * Service Composition
+    * Rule Systems
+
+* (Can do with 1 and 2) Universal remote (generic object
+browser, does not understand semantics) -- Human does the
+semantic reasoning
+
+* Translator (does need to understand semantics)
+
+* Machine learning, big data aggregation
+
+# Aspects:
+
+* Data vs. Metadata (actual metadata
+  vs. syntactic/structural/semantic metadata; static
+  vs. non-static)
+  
+    * Separation of metadata
+      * Need to match up structure of data with structure of
+        separate metadata then (cf. CSS selectors) -- requires
+        structural interoperability
+     * Find them
+        * through a link from the data
+        * through some external matching
+
+* "Semantic Model is in the head of the developer"
+  vs. who is responsible for semantically annotating the data
+  from a device... (need structural interoperability to be
+  able to do that); manufacturer-provided
+  vs. integrator-provided ("fifth floor" = context information)
+
+# Examples:
+
+## Color (RGB color)
+
+* structure three values together and call it "color"
+* know which one is red, green, blue
+
+## Lighting (IKEA vs. Philips)
+
+
+
+## Garbage collection
+
+* time of pickup
