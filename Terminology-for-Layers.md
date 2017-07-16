@@ -5,6 +5,11 @@ Michael McCool, Dan Brickley, Milan M, Kerry Lynn. Juan Carlos Zuniga, Carsten B
 # Logistics
 Meeting 4-5 today (Sunday, July 16), immediately after breakout session, to make notes and fill out outline.
 
+# Glossary
+Proposed terms and definitions to go here.
+* Template
+   - Definition
+
 # Topics/Ideas Discussed
 An unorganized list of topics and ideas mentioned, to use as input.
 - Need to consider audience, users, and use cases
