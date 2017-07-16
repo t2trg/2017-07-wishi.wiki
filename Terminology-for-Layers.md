@@ -8,19 +8,29 @@ Meeting 4-5 today (Sunday, July 16), immediately after breakout session, to make
 # Topics/Ideas Discussed
 An unorganized list of topics and ideas mentioned, to use as input.
 - Need to consider audience, users, and use cases
-- Already a set of tools and stacks in wide use; imperfect, but.  This is not the place for a comprehensive survey, but some example stacks would be be useful.
-- May be multiple layers even within structural layer (eg close to the serialization, more abstract model closer to the application).  
+- Already a set of tools and stacks in wide use; imperfect, but useful
+   - This is not the place for a comprehensive survey, but some example stacks would be useful.
+       - JSON-LD/JSON-Schema/JSON/CBOR
+       - RDFa/XSL/XML/EXI
+- May be multiple layers even within structural layer 
+   - One close to the serialization, then a more abstract model closer to the application  
    - Don't want to overcontrain structural model by serialization (syntactic model)
    - Structural interop is a prerequisite for semantic interop.
-   - Reasons for layering: separation if concerns, modularity, reuse, loose coupling
+   - Reasons for layering: 
+       - separation of concerns
+       - modularity
+       - reuse
+       - loose coupling
 - May be multiple sources of semantics: device, link, third parties (multiple, official and unofficial)
-   - Instance and type identity useful to search for metadata
+   - Instance and type identity useful to search for metadata (see also metadata types, lifecycle...)
    - "It's only hypermedia if data and metadata are combined"
    - Third-party semantics: Manufacturer, ingergrator, user
    - Duplicated labor, consistency, integration issues
-   - May be "pre-shared" semantics that may be implicit in "internal" ecosystem use but have to be made explicit in some contexts eg during translation
+   - What are economic incentives for generating metadata
+   - May be "pre-shared" semantics that may be implicit in "internal" ecosystem use 
+   - Pre-shared metadata will have to be made explicit in some contexts eg during translation
 - Translation
-   - point-to-point O(n^2) vs intermediate O(n)
+   - Compare point-to-point O(n^2) vs intermediate O(n) approaches (and hybrids)
    - Use of intermediary as analysis tool to get (generate, find, or specify/request) a point-to-point translator
    - Goal should be to generate efficient translators, not go up through intermediary every time
    - Intermediary needs to have broad semantic scope
