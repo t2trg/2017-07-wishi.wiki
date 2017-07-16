@@ -8,18 +8,18 @@ coordination call are all that is listed.
 
 # Candidate Breakout Topics
 
-## Building a Corpus of Useful Examples/Use Cases
+## Structural Interoperability, Syntactic Interoperability
 
-How do we know when we are done?
-We need to check our designs against realistic use cases, which then
-turn into examples of using the technology.
-Different technological approaches should be measured against the same
-set of use cases/examples, so it is a good idea to collect them for
-all to use.  How do we do that?
+Initiative -- interoperable data definition -- cross-domain interoperability
 
-(Also touches on licensing and organization, below.)
+Express everything in RDF?  (+ OWL + RDF-Shape?)
 
-## Aggregating Data from Different Models
+Schema Frameworks and their practicalities
+
+Tools
+
+
+## Aggregating Data from Different Models (Semantic interoperability)
 
 "there are lots of competing attempts at standards.  There is not much
 yet on delivering the promise on aggregating the data across different
@@ -32,13 +32,6 @@ suggested that this might be a good topic for a Sunday breakout."
 "Carsten suggested a breakout session about terminology on Sunday.
 Milan: we were talking for two months before realized we were talking
 about different things."
-
-## Models for Identity and Identity Management
-
-"Identity management is an example for an issue not provided yet
-because different players have different models.  Might use breakout
-to see how things can be harmonized.  Carsten suggests having a Sunday
-breakout specifically for modeling identity management."
 
 ## Media Type Evolution
 
@@ -54,12 +47,34 @@ information that can be used in an implementation to enable partial
 processing of information.  Can this maybe remedied by metadata
 (self-description/thing description)?
 
+# How to do things
+
+## Building a Corpus of Useful Examples/Use Cases
+
+How do we know when we are done?
+We need to check our designs against realistic use cases, which then
+turn into examples of using the technology.
+Different technological approaches should be measured against the same
+set of use cases/examples, so it is a good idea to collect them for
+all to use.  How do we do that?
+
+(Also touches on licensing and organization, below.)
+
 ## Architectural and administrative organization
 
 Organizations and projects have different scope and play different roles with respect to each other. Still there is a fair amount of overlap and responsibilities.
 It is proposed to have a Breakout session to discuss about scopes (technical and commercial), overlaps, and potential collaborations, considering also administrative topics such as licenses, membership, openness, means of participation, etc.
 
 Contact: Juan Carlos
+
+# security
+
+## Models for Identity and Identity Management
+
+"Identity management is an example for an issue not provided yet
+because different players have different models.  Might use breakout
+to see how things can be harmonized.  Carsten suggests having a Sunday
+breakout specifically for modeling identity management."
 
 ## IoT Security - Threats, Security mitigations and Profiles
 
