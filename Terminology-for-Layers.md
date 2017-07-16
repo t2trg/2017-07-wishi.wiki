@@ -5,6 +5,13 @@ Michael McCool, Dan Brickley, Milan M, Kerry Lynn. Juan Carlos Zuniga, Carsten B
 # Logistics
 Meeting 4-5 today (Sunday, July 16), immediately after breakout session, to make notes and fill out outline.
 
+# Topics/Ideas Discussed
+An unorganized list of topics and ideas mentioned, to use as input.
+- Need to consider audience, users, and use cases
+- Already a set of tools and stacks in wide use; imperfect, but.  This is not the place for a comprehensive survey, but some example stacks would be be useful.
+- May be multiple layers even within structural layer (eg close to the serialization, more abstract model clpser to the application)
+- May be multiple sources of semantics: device, link, third parties (multiple, official and unofficial)
+
 # Layers
 
 Semantic Interoperability — understand what
