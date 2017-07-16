@@ -2,6 +2,9 @@ This wiki page (in markdown) tries to capture the results of the first breakout.
 
 Michael McCool, Dan Brickley, Milan M, Kerry Lynn. Juan Carlos Zuniga, Carsten Bormann
 
+# Logistics
+Meeting 4-5 today (Sunday, July 16), immediately after breakout session, to make notes and fill out outline.
+
 # Layers
 
 Semantic Interoperability — understand what
