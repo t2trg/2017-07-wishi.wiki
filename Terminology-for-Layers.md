@@ -93,17 +93,17 @@ semantic reasoning
   able to do that); manufacturer-provided
   vs. integrator-provided ("fifth floor" = context information)
 
-# Examples:
+# Other Terminology
 
-## Color (RGB color)
+Describing
 
-* structure three values together and call it "color"
-* know which one is red, green, blue
+* "the thing as manufactured" [information that should not have to be added by integrator]
 
-## Lighting (IKEA vs. Philips)
+vs.
+
+* "the thing as integrated, with applied metadata"
+
+Ontologies vs. Vocabularies vs. "Tagging dictionaries" (e.g., Haystack, cf. OCF RTs)
 
 
-
-## Garbage collection
-
-* time of pickup
+# See also: Examples.
