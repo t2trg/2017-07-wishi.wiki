@@ -38,8 +38,8 @@ T2TRG/OCF 2017 Nov 10 (Singapore)
 
 Workshop at security conference
 "security metadata"
-2018 May, IEEE
-2018 Feb, San Diego (ISOC)
+* 2018 May, IEEE
+* 2018 Feb, San Diego (ISOC)
 (Workshop to be put together ➔ Michael McCool, )
 
 September deadline IEEE special issue semantic interoperability
